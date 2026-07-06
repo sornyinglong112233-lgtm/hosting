@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <style>
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container{
+height: 100%;
+width: 100%;
+}
+.Titail{
+  color: black;
+  font-size: 25px;
+  font-weight: 500;
+  font-family:fantasy;
+  display: flex;
+  align-items: center;
+  padding-left: 30px;
+}
+.logo{
+  padding-right: 5px;
+}
+.link{
+  display: flex;
+  gap: 60px;
+  padding-left: 230px;
+  font-weight: 400;
+}
+.search{
+  padding-right: 50px;
+}
+.body{
+
+height: 400px;
+margin: 30px 50px;
+border-radius: 20px;
+}
+.log{
+  color: white;
+  padding: 0px 10px;
+ 
+}
+.rag{
+  color: white;
+  padding: 0px 10px;
+  
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-image: url("https://img.magnific.com/free-vector/animal-background-vector-with-cute-pets-illustration_53876-127698.jpg?semt=ais_hybrid&w=740&q=80");
+    background-position: center;
+    object-fit: cover;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.container{
+    width:80%;
+    margin:60px auto;
+}
+
+h1{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:50px;
+    color:#222;
+}
+
+.contact-box{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.card{
+    display:flex;
+    align-items:center;
+    background: burlywood;
+    padding:35px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.card:hover{
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    transform:translateY(-5px);
+}
+
+.icon{
+    font-size:50px;
+    margin-right:25px;
+}
+
+.content h2{
+    margin-bottom:10px;
+    color:#222;
+}
+
+.content p{
+    color:#555;
+    margin-bottom:15px;
+}
+
+.content a{
+    color:#000;
+    font-weight:bold;
+    
+}
+
+@media(max-width:768px){
+
+.contact-box{
+    grid-template-columns:1fr;
+}
+
+.container{
+    width:90%;
+}
+
+
+}
+
+</style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-danger  ">
+  <div class="container-fluid">
+    <div class="Titail">
+      <img class="logo" height="50px" width="60px" src="https://img.icons8.com/?size=100&id=9199&format=png&color=000000" alt="">
+      Pet Store
+    </div>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse link " id="navbarNav">
+      <ul class="navbar-nav gap-3">
+        <li class="nav-item">
+         <a class="nav-link fs-6 link-light fw-bold" href="homepage.html">Home Page</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link fs-6 link-light fw-bold" href="product.html">Product Page</a>
+        </li>
+        <li class="nav-item ">
+          <a class="nav-link fs-6 link-light fw-bold" href="contact.html">Contact us</a>
+        </li>
+        <button type="button" class="btn btn-outline-light log">login account</button>
+        <button type="button" class="btn btn-outline-light reg ">Register</button>
+    </div>
+  </div>
+  <nav class="navbar search ">
+  <div class="container-fluid">
+    <form class="d-flex" role="search">
+      <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+      <button class="btn btn-outline-light" type="submit">Search</button>
+    </form>
+  </div>
+</nav>
+</nav>
+
+<div class="container">
+
+<h1>Need More Help?</h1>
+
+<div class="contact-box">
+
+<div class="card">
+<div class="icon"><img src="https://img.icons8.com/?size=100&id=QP6ADhc43z2T&format=png&color=000000" alt=""></div>
+<div class="content">
+<h2 >Telegram us at +855 713410443</h2>
+<p>Message and data rates may apply</p>
+<a class="text-decoration-none" href="#">Text Us</a>
+</div>
+</div>
+
+<div class="card">
+<div class="icon"><img src="https://img.icons8.com/?size=100&id=uUhNNuMdfOjI&format=png&color=000000" alt=""></div>
+<div class="content">
+<h2>Chat with a Specialist</h2>
+<p>Available 7am-11pm, 7 days a week</p>
+<a class="text-decoration-none" href="#">Chat Now</a>
+</div>
+</div>
+
+<div class="card">
+<div class="icon"><img src="https://img.icons8.com/?size=100&id=9730&format=png&color=000000" alt=""></div>
+<div class="content">
+<h2>Call us +855 713410443</h2>
+<p>Available 7am-11pm, 7 days a week</p>
+<a class="text-decoration-none" href="#">Call Us</a>
+</div>
+</div>
+
+<div class="card">
+<div class="icon"><img src="https://img.icons8.com/?size=100&id=YRRhCXfA0Vd0&format=png&color=000000" alt="">
+</div>
+<div class="content">
+<h2 class="fs-3 fw-bold">sornyinglong112233@gamil.com</h2>
+<p>We'd love to hear from you!</p>
+<a class="text-decoration-none" href="#">Email Us</a>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

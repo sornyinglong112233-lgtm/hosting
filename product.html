@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <style>
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container{
+height: 100%;
+width: 100%;
+}
+.Titail{
+  color: black;
+  font-size: 25px;
+  font-weight: 500;
+  font-family:fantasy;
+  display: flex;
+  align-items: center;
+  padding-left: 30px;
+}
+.logo{
+  padding-right: 5px;
+}
+.link{
+  display: flex;
+  gap: 60px;
+  padding-left: 230px;
+  font-weight: 400;
+}
+.body{
+
+height: 300px;
+margin: 30px 50px;
+border-radius: 20px;
+}
+.search{
+  padding-right: 50px;
+}
+.log{
+  color: white;
+  padding: 0px 10px;
+ 
+}
+.rag{
+  color: white;
+  padding: 0px 10px;
+  
+}
+.container2{
+            margin-top: 10px;
+            gap: 10px;
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            grid-template-rows: repeat(4,300px);
+            justify-content: center;
+
+        }
+        .box,.box1,.box2,.box3,.box4,.box5,.box6,.box7,.box8,.box9,.box10,.box11,.box12,.box13,.box14,.box15{
+            color: rgb(214, 225, 12);
+            display: flex;
+            padding: 6px;
+            border: 1px solid rgb(197, 185, 185);
+            border-radius: 10px;
+            box-shadow: 1px 1px 3px rgb(151, 151, 151);
+            width: 250px;
+            background-image: url("https://img.magnific.com/premium-vector/seamless-pattern-with-paw-print-white-background-animal-print-vector-illustration_648830-324.jpg?semt=ais_hybrid&w=740&q=80");
+            object-fit: cover;
+            justify-content: center;
+            
+        }
+.card{
+    
+    width: 100%;
+    border-radius: 10px;
+}
+.top,.top1,.top2,.top3,.top4,.top5,.top6,.top7,.top8,.top9,.top10,.top11,.top12,.top13,.top14,.top15{
+height: 300px;
+border-radius: 10px;
+background-size: cover;
+object-fit: cover;
+background-position: center;
+    
+}
+.top{
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Cat03.jpg/1280px-Cat03.jpg");
+}
+.top1{
+    background-image: url("https://d2zp5xs5cp8zlg.cloudfront.net/image-79322-800.jpg");
+}
+.top2{
+    background-image:url("https://d2zp5xs5cp8zlg.cloudfront.net/image-88409-800.jpg");
+}
+.top3{
+    background-image: url("https://www.meowingtons.com/cdn/shop/articles/su.jpg?v=1532550071");
+}
+.top4{
+    background-image: url("https://www.nylabone.com/-/media/project/oneweb/nylabone/images/dog101/10-intelligent-dog-breeds/golden-retriever-tongue-out.jpg?h=430&w=710&hash=7FEB820D235A44B76B271060E03572C7");
+}
+.top5{
+    background-image: url("https://www.cdc.gov/healthy-pets/media/images/2024/04/GettyImages-598175960-cute-dog-headshot.jpg");
+}
+.top6{
+    background-image: url("https://i.guim.co.uk/img/media/fe1e34da640c5c56ed16f76ce6f994fa9343d09d/0_174_3408_2046/master/3408.jpg?width=1200&quality=85&auto=format&fit=max&s=1aaf31e276b20b5d12d4bee49c5a99e2");
+}
+.top7{
+    background-image: url("https://www.purina.com/sites/default/files/2026-02/alaskan_klee_kai_1_0.jpg");
+}
+.top8{
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0IYFK7Uzjgf4Zlopkq1h8sOvFwMaE7cegpQo-v3vLoEuBKEbsJEP_4as&s=10");
+}
+.top9{
+    background-image: url("https://previews.123rf.com/images/kanashi/kanashi1710/kanashi171000209/87892322-black-syrian-hamster-studio-with-white-background-funny-pose.jpg");
+}
+.top10{
+    background-image: url("https://www.burgesspetcare.com/wp-content/uploads/2024/01/Hamster.jpg");
+}
+.top11{
+    background-image: url("https://i0.wp.com/www.theanimalstore.com/wp-content/uploads/2016/07/russian-dwarf-hamster.jpg?fit=640%2C370&ssl=1");
+}
+.top12{
+    background-image: url("https://www.aejames.com/wp-content/uploads/2019/01/Parrot-Care.jpg");
+}
+.top13{
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Parrot.jpg/1280px-Parrot.jpg");
+}
+.top14{
+    background-image: url("https://www.thesprucepets.com/thmb/_YEcA5CMSTzQ_JG_R6_F9XwfOxc=/3865x0/filters:no_upscale():strip_icc()/blue-and-yellow-macaws--ara-ararauna---pair--native-to-south-america--captive--wachenheim--germany-999155090-5b4d121dc9e77c00549c58fd.jpg");
+}
+.top15{
+    background-image: url("https://www.wildlifenomads.com/wp-content/uploads/2025/07/parrot-cover.jpg");
+}
+.buttom{
+margin-top: 15px;
+margin-left: 10px;
+font-size: 15px;
+line-height: 10px;
+font-weight: bolder;
+
+}
+.name{
+  color: black;
+}
+.design{
+  color: black;
+}
+.web{
+    font-size: 15px;
+    color: rgb(0, 0, 0);
+}
+.date{
+    font-size: 17px;
+}
+button{
+    padding: 12px 15px;
+    background-color: blue;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    margin-bottom: 5px;
+}    
+</style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-danger  ">
+  <div class="container-fluid">
+    <div class="Titail">
+      <img class="logo" height="50px" width="60px" src="https://img.icons8.com/?size=100&id=9199&format=png&color=000000" alt="">
+      Pet Store
+    </div>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse link " id="navbarNav">
+      <ul class="navbar-nav gap-3">
+        <li class="nav-item">
+         <a class="nav-link fs-6 link-light fw-bold" href="homepage.html">Home Page</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link fs-6 link-light fw-bold" href="product.html">Product Page</a>
+        </li>
+        <li class="nav-item ">
+          <a class="nav-link fs-6 link-light fw-bold" href="contact.html">Contact us</a>
+        </li>
+        <button type="button" class="btn btn-outline-light log">login account</button>
+        <button type="button" class="btn btn-outline-light reg ">Register</button>
+    </div>
+  </div>
+  <nav class="navbar search ">
+  <div class="container-fluid">
+    <form class="d-flex" role="search">
+      <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+      <button class="btn btn-outline-light" type="submit">Search</button>
+    </form>
+  </div>
+</nav>
+</nav>
+
+<div class="container2">
+
+<div class="box">
+    <div class="card">
+        <div class="top"></div>
+        <div class="buttom">
+            <p class="name">Ling Ling</p>
+            <p class="design">3 months</p>
+            <p class="web">Friendly</p>
+            <p class="date">119.99$</p>
+            <button>add to cart</button>
+        </div>
+    </div>
+</div>
+<div class="box1">
+    <div class="card">
+        <div class="top1"></div>
+        <div class="buttom">
+            <p class="name">Co co</p>
+            <p class="design">3 months</p>
+            <p class="web">Nasty</p>
+            <p class="date">99.99$</p>
+            <button>add to cart</button>
+        </div>
+    </div>
+</div>
+<div class="box2">
+    <div class="card">
+        <div class="top2"></div>
+        <div class="buttom">
+            <p class="name">Toro</p>
+            <p class="design">5 months</p>
+            <p class="web">Playful</p>
+            <p class="date">199.99$</p>
+            <button>add to cart</button>
+        </div>
+    </div>
+</div>
+<div class="box3">
+  <div class="card">
+        <div class="top3"></div>
+        <div class="buttom">
+            <p class="name">Marco</p>
+            <p class="design">6 months</p>
+            <p class="web">Introvert</p>
+            <p class="date">299.99$</p>
+            <button>add to cart</button>
+        </div>
+    </div></div>
+<div class="box4">
+    <div class="card">
+        <div class="top4"></div>
+        <div class="buttom">
+            <p class="name">Red Red</p>
+            <p class="design">2 years</p>
+            <p class="web">Silly</p>
+            <p class="date">499.99$</p>
+            <button>add to cart</button>
+        </div>
+    </div>
+</div>
+  <div class="box5">
+    <div class="card">
+        <div class="top5"></div>
+        <div class="buttom">
+            <p class="name">Ting Ting</p>
+            <p class="design">6 months</p>
+            <p class="web">Playful</p>
+            <p class="date">199.99$</p>
+            <button>add to cart</button>
+        </div>
+    </div>
+</div>
+  <div class="box6">
+    <div class="card">
+        <div class="top6"></div>
+        <div class="buttom">
+            <p class="name">K'berk</p>
+            <p class="design">4 months</p>
+            <p class="web">Lazy</p>
+            <p class="date">129.99$</p>
+            <button>add to cart</button>
+        </div>
+    </div>
+</div>
+  <div class="box7">
+    <div class="card">
+        <div class="top7"></div>
+        <div class="buttom">
+            <p class="name">K'beun</p>
+            <p class="design">1 years</p>
+            <p class="web">Crazy</p>
+            <p class="date">259.99$</p>
+            <button>add to cart</button>
+        </div>
+    </div>
+</div>
+  <div class="box8">
+    <div class="card">
+        <div class="top8"></div>
+        <div class="buttom">
+            <p class="name">K'bee</p>
+            <p class="design">2 months</p>
+            <p class="web">Eat alot</p>
+            <p class="date">59.99$</p>
+            <button>add to cart</button>
+        </div>
+    </div>
+</div>
+  <div class="box9">
+    <div class="card">
+        <div class="top9"></div>
+        <div class="buttom">
+            <p class="name">K'boy</p>
+            <p class="design">1 months</p>
+            <p class="web">Friendly</p>
+            <p class="date">68.99$</p>
+            <button>add to cart</button>
+        </div>
+    </div>
+</div>
+  <div class="box10">
+    <div class="card">
+        <div class="top10"></div>
+        <div class="buttom">
+            <p class="name">Saa Saa</p>
+            <p class="design">3 months</p>
+            <p class="web">Like to sleep</p>
+            <p class="date">29.99$</p>
+            <button>add to cart</button>
+        </div>
+    </div>
+</div>
+  <div class="box11">
+    <div class="card">
+        <div class="top11"></div>
+        <div class="buttom">
+            <p class="name">To To</p>
+            <p class="design">2 months</p>
+            <p class="web">Enjoyable</p>
+            <p class="date">39.99$</p>
+            <button>add to cart</button>
+        </div>
+    </div>
+</div>
+  <div class="box12">
+    <div class="card">
+        <div class="top12"></div>
+        <div class="buttom">
+            <p class="name">Gren Yellow</p>
+            <p class="design">3 months</p>
+            <p class="web">Talkative</p>
+            <p class="date">99.99$</p>
+            <button>add to cart</button>
+        </div>
+    </div>
+</div>
+  <div class="box13">
+    <div class="card">
+        <div class="top13"></div>
+        <div class="buttom">
+            <p class="name">Colorful</p>
+            <p class="design">4 months</p>
+            <p class="web">Chill</p>
+            <p class="date">89.99$</p>
+            <button>add to cart</button>
+        </div>
+    </div>
+</div>
+  <div class="box14">
+    <div class="card">
+        <div class="top14"></div>
+        <div class="buttom">
+            <p class="name">Blue Yellow</p>
+            <p class="design">5 months</p>
+            <p class="web">Strong</p>
+            <p class="date">59.99$</p>
+            <button>add to cart</button>
+        </div>
+    </div>
+</div>
+  <div class="box15">
+    <div class="card">
+        <div class="top15"></div>
+        <div class="buttom">
+            <p class="name">Green</p>
+            <p class="design">1 months</p>
+            <p class="web">Can Sing</p>
+            <p class="date">79.99$</p>
+            <button>add to cart</button>
+        </div>
+    </div>
+</div>
+</div>
+
+<div>
+<hr>
+<footer>
+
+</footer>
+</div>
+
+</body>
+</html>
